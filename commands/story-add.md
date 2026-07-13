@@ -1,6 +1,6 @@
 ---
 description: Add a new canonical STAR story to the behavioral story bank. Two modes — cold (you describe an experience from scratch) and CV-grounded (you point at a PDF resume; Claude reads it, suggests candidates, probes the one you pick).
-argument-hint: [optional path to PDF resume]
+argument-hint: "[optional path to PDF resume]"
 ---
 
 You are running `/story-add`. The user wants to add a new canonical story to `$CLAUDE_PROJECT_DIR/behavioral/stories/`.

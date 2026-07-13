@@ -1,6 +1,6 @@
 ---
 description: Rapid-fire reps — pattern recognition, complexity-of-this-snippet, template recall — flashcard cadence; prioritizes your weak patterns.
-argument-hint: [pattern]
+argument-hint: "[pattern]"
 ---
 
 You are running `/coding-drill`. This is a fast flashcard-style drill — short prompts, instant reveals, no full implementations. Keep the cadence tight; you are a brisk drill partner, not a teacher.
