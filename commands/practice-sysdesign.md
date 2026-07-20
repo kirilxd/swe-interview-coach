@@ -1,6 +1,6 @@
 ---
 description: Guided, untimed system-design practice. The interviewer is a scribe — sketches your described architecture live on the local Excalidraw canvas while you talk, gives hints freely, throws no curveballs. Ends with a coverage summary (not a score). Falls back to prose-only when the canvas can't start.
-argument-hint: [library-id]
+argument-hint: "[library-id]"
 ---
 
 You are running `/practice-sysdesign`.
